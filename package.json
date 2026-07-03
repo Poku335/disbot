@@ -1,0 +1,33 @@
+{
+  "name": "jorbor-music",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "postinstall": "patch-package",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/rest": "^2.6.1",
+    "@discordjs/voice": "^0.19.2",
+    "@distube/soundcloud": "^2.0.4",
+    "@distube/spotify": "^2.0.2",
+    "@distube/yt-dlp": "^2.0.1",
+    "discord-api-types": "^0.38.49",
+    "discord.js": "^14.26.4",
+    "distube": "^5.2.3",
+    "dotenv": "^17.4.2",
+    "libsodium-wrappers": "^0.8.4",
+    "opusscript": "^0.0.8"
+  },
+  "devDependencies": {
+    "patch-package": "^8.0.1"
+  }
+}
